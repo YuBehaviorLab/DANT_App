@@ -1,5 +1,7 @@
 # DANT App
 
+> **DANT_App has moved to [YuBehaviorLab/pyDANT](https://github.com/YuBehaviorLab/pyDANT/tree/master/DANT_App).** For new installations, use the [setup guide](https://github.com/YuBehaviorLab/pyDANT/tree/master/DANT_App#install-and-start). One checkout now includes the engine, DANT_App, DANT_ChainAudit and DANT_Audit. The standalone version remains here for existing workflows.
+
 Track neurons across recording sessions from a local browser. Select one animal and implant, inspect the available dates, and run [pyDANT](https://github.com/jiumao2/pyDANT) on the RTarrays. Each run saves a MATLAB v7.3 `spikeInfo.mat`, a `Units.csv` catalog and a replayable Jupyter notebook. Source files stay unchanged. The optional reference catalog is used only after tracking.
 
 ![Six synthetic sessions selected in DANT App with the completed run summary](docs/screenshots/run.png)
